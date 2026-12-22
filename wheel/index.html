@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Zorion prize wheel</title>
+  <meta name="description" content="Spin the Zorion prize wheel every week. Every spin wins, from $1 to $1,000." />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex" />
+  <meta name="theme-color" content="#0a0a0b" />
+  <link rel="icon" href="./img/icon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/index-CytDQHnm.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CyBNbpNp.css">
+</head>
+<body class="loading">
+  <div class="back b0"><i class="rays"></i><h1 class="giant" id="t0" data-split>Spin to win</h1></div>
+  <div class="back band g1"></div><div class="back b1"></div>
+  <div class="back band g2"></div><div class="back b2"></div>
+  <div class="back band g3"></div><div class="back b3"><i class="rays"></i></div>
+
+  <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="loader" aria-hidden="true"><i></i></div>
+
+  <header>
+    <a class="logo" href="#wheel" data-go="0" aria-label="Zorion, back to the start"></a>
+    <button id="sound" class="icon" type="button" aria-pressed="true" aria-label="Sound">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.7a.7.7 0 0 0-1.2-.5L6.4 7.6a1.4 1.4 0 0 1-1 .4H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.4a1.4 1.4 0 0 1 1 .4l3.4 3.4a.7.7 0 0 0 1.2-.5z"/><path class="w" d="M16 9a5 5 0 0 1 0 6M19.4 18.4a9 9 0 0 0 0-12.8"/><path class="x" d="m22 9-6 6M16 9l6 6"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section id="wheel" class="s s0">
+      <p class="lead l">Up to $1,000 every week, paid to your wallet</p>
+      <p class="lead r">Flick the wheel or scroll on</p>
+    </section>
+    <section id="prizes" class="s s1">
+      <h2 class="h"><span>Seven prizes,</span> <span class="ac">no blanks</span></h2>
+      <ul class="tiers"><li>Legendary</li><li>Epic</li><li>Rare</li><li>Uncommon</li><li>Lucky</li><li>Common</li><li>Basic</li></ul>
+    </section>
+    <section id="tasks" class="s s2">
+      <div class="copy">
+        <h2 class="h"><span>Three tasks</span><span class="ac">light it up</span></h2>
+        <ol class="list">
+          <li><i></i><span>Spend $29 with your card</span></li>
+          <li><i></i><span>Keep over $10 all week with Earn on</span></li>
+          <li><i></i><span>Follow Zorion on X</span></li>
+        </ol>
+        <p class="lead">Do all three in a week and get 1 spin on Monday. An unused spin stays with you</p>
+      </div>
+    </section>
+    <section id="spin" class="s s3">
+      <div class="copy">
+        <div class="state idle"><h2 class="h"><span>Every spin</span><span class="ac">wins</span></h2><p class="lead">Prizes from $1 to $1,000</p></div>
+        <div class="state run" aria-hidden="true"><h2 class="h"><span>The wheel</span><span class="ac">is spinning</span></h2><p class="lead">Your prize is on its way</p></div>
+        <div class="state won" aria-live="polite"><h2 class="h"><span>Wow, <b id="prize">$1,000</b></span><span class="ac">is yours</span></h2><p class="lead">In the app, prizes go straight to your wallet</p></div>
+        <button id="go" class="btn" type="button">Spin now</button>
+        <p class="note">This is a demo. Real spins are in the Zorion app</p>
+      </div>
+    </section>
+  </main>
+  <nav aria-label="Sections"></nav>
+  <div id="track" aria-hidden="true"></div>
+</body>
+</html>
