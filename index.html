@@ -1,63 +1,6 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=1512"><title>Сгущёнка</title>  <script type="module" crossorigin src="./assets/site-4HLI5mKN.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/site-BUKF7D9-.css">
-</head>
-<body>
-<main id="stage">
-<canvas id="gl" aria-hidden="true"></canvas>
-  <section id="s1" aria-label="Банка">
-    <div class="back">
-      <svg class="vee" viewBox="0 0 1512 945" aria-hidden="true">
-        <g id="vee" fill="#102E76"><path d="M-1200-1368 756 838 2712-1368V-1336L756 870-1200-1336Z"/><path d="M-1200-1294 756 912 2712-1294V-1122L756 1084-1200-1122Z"/><path d="M-1200-1080 756 1126 2712-1080V-1048L756 1158-1200-1048Z"/></g>
-      </svg>
-      <h1 class="giant" id="t1" data-split>СГУЩЁНКА</h1>
-    </div>
-    <div class="fore">
-      <p class="lead" id="l1">Молоко, сахар и&nbsp;жестяная банка. Больше ничего не&nbsp;нужно</p>
-      <p class="lead right" id="r1">Покрутите банку мышью или листайте дальше</p>
-    </div>
-  </section>
-  <section id="s2" aria-label="Этикетка">
-    <i class="band navy"></i><i class="band cyan"></i>
-    <div class="back milk"><h2 class="giant" id="t2" data-split>УЗНАЮТ&nbsp;С&nbsp;ПОЛКИ</h2></div>
-    <div class="fore"><ul id="n2">
-      <li><b style="background:#0092E4"></b><h3>Голубой</h3><p>Фон и медальон с&nbsp;названием</p></li>
-      <li><b style="background:#102E76"></b><h3>Синий</h3><p>Ромбы, которые смыкаются по&nbsp;кругу</p></li>
-      <li><b style="background:#fff"></b><h3>Белый</h3><p>Тут всё понятно: молоко</p></li>
-    </ul></div>
-  </section>
-  <section id="s3" aria-label="Вскрытие">
-    <i class="band white"></i><i class="band cyan"></i>
-    <div class="back navy"><h2 class="giant" id="t3"><span id="t3a">ВСКРЫ</span><span id="t3b">ВАЕМ</span></h2></div>
-    <div class="fore"><p class="lead" id="l3">Один круг открывалкой, и&nbsp;крышка отходит</p><p class="lead right" id="r3">Край острый, облизывайте ложку</p></div>
-  </section>
-  <section id="s4" aria-label="Густота">
-    <div class="back cyan"><h2 class="giant" id="t4"><span data-split>ТЕЧЁТ</span><span data-split>НЕ СПЕША</span></h2></div>
-    <div class="fore"><dl id="n4">
-      <div><dt>8,5%</dt><dd>молочного жира</dd></div>
-      <div><dt>43,5%</dt><dd>сахарозы, не&nbsp;меньше</dd></div>
-      <div><dt>26,5%</dt><dd>воды, не&nbsp;больше</dd></div>
-    </dl><p id="g4">Нормы для цельного сгущённого молока, ГОСТ&nbsp;31688-2012</p></div>
-  </section>
-  <section id="s5" aria-label="Варёнка">
-    <div class="back" id="b5">
-      <h2 class="giant" id="t5">ВАРИМ</h2><div id="clock" aria-hidden="true">0:00</div>
-      <div id="rail">
-        <figure><img src="./img/nuts.webp" alt="Печенье-орешки с варёной сгущёнкой"><figcaption>ОРЕШКИ</figcaption></figure>
-        <figure><img src="./img/tubes.webp" alt="Вафельные трубочки с варёной сгущёнкой"><figcaption>ТРУБОЧКИ</figcaption></figure>
-        <figure><img src="./img/anthill.webp" alt="Торт Муравейник"><figcaption>МУРАВЕЙНИК</figcaption></figure>
-      </div>
-    </div>
-    <div class="fore"><div id="cook"><label for="dial">Потяните время варки</label><input id="dial" type="range" min="0" max="180" value="0"><div id="ticks"><span>0</span><span>1 час</span><span>2 часа</span><span>3 часа</span></div>
-      <p>Вода всё время выше крышки: если она выкипит, банка может взорваться. Открывайте, когда остынет.</p></div></div>
-  </section>
-  <section id="s6" aria-label="Пирамида">
-    <i class="vband" style="background:#102E76"></i><i class="vband" style="background:#fff"></i>
-    <div class="back cyan vband"><h2 class="giant" id="t6" data-split>ОДНОЙ&nbsp;МАЛО</h2></div>
-    <div class="fore"><p class="lead" id="l6">Нажмите на&nbsp;любую банку</p><button id="push">Толкнуть пирамиду</button></div>
-  </section>
-<svg id="flood" viewBox="0 0 1512 945" preserveAspectRatio="none" aria-hidden="true"><path id="fp" fill="#FBF3DC"/></svg>
-<nav id="nav" aria-label="Секции"></nav>
-</main>
-<div id="load"></div>
-<div id="scroll"></div>
-</body></html>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Эксперименты</title>
+<style>*{box-sizing:border-box;margin:0}body{min-height:100vh;background:#FBF3DC;color:#102E76;font:500 20px/1.35 system-ui,sans-serif;padding:clamp(24px,5vw,64px)}
+h1{font-size:clamp(44px,9vw,132px);line-height:.95;letter-spacing:-.04em;font-weight:900;margin-bottom:clamp(32px,6vw,72px)}
+a{display:block;max-width:680px;color:inherit;text-decoration:none}a i{display:block;aspect-ratio:16/8;background:url(label.webp) center/33.34% auto}
+a b{display:block;font-size:32px;margin-top:20px}a:hover b,a:focus-visible b{text-decoration:underline;text-underline-offset:6px}</style></head>
+<body><h1>Эксперименты</h1><a href="sgushchenka/"><i></i><b>Сгущёнка</b>Промо-сайт банки в 3D. Лучше смотреть с компьютера</a></body></html>
